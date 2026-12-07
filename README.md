@@ -1,6 +1,10 @@
+<div align="center">
+
 # FeedIntel
 
 **Turn a bounded short-video search into a report you can trace back to its sources.**
+
+</div>
 
 > **Problem.** Comparing competitors or exploring a topic means sorting through clips, checking how engagement is counted, and keeping track of which videos support each observation.
 >
@@ -8,7 +12,11 @@
 >
 > **Evidence.** Both analysis paths passed the local HTTP smoke test. Each returned a six-video fictional sample, three evidence-linked insights, and an identical result when reopened by ID. [Run the same check](#verify-the-pipeline).
 
+<div align="center">
+
 [Workspace](#two-ways-to-start) · [Architecture](#from-query-to-report) · [Try it locally](#run-the-demos) · [Live configuration](#configure-live-mode) · [Evidence and limits](#what-the-results-support)
+
+</div>
 
 ## Two ways to start
 
