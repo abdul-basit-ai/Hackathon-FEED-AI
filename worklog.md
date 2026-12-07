@@ -29,3 +29,5 @@ Refresh the main README and add source-grounded figures for FeedIntel. Preserve 
 ## State
 
 The centered opening was previously published and verified on `main`. The README refresh and both SVGs are drafted against `1ff920e`. Relative links and anchors, SVG structure, and tracked fixture values were checked. The refresh includes a live-path diagram and a fictional browser example.
+
+- Combined review rendered the published SVGs with Cairo and inspected readability, spacing and labels. The README opening, image paths, repository links and single root worklog were checked again after publication.
