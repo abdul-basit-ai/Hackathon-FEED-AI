@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="440" viewBox="0 0 1120 440" role="img" aria-labelledby="title description" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <title id="title">How FeedIntel turns a query into a report</title>
+  <desc id="description">Competitor Spy and Trend Detector submit to a shared API running on Node.js or Supabase Edge. In live mode it retrieves a bounded Oriane search sample, computes metrics, validates evidence IDs from the configured analysis provider, and saves an owner-scoped report. Backend demo mode uses fictional adapters and in-memory storage.</desc>
+  <rect x="0" y="0" width="1120" height="440" rx="0" fill="#FFFFFF" stroke="none"/>
+  <rect x="1" y="1" width="1118" height="438" rx="20" fill="none" stroke="#D8E3EF"/>
+  <text x="40" y="56" fill="#172B4D" font-size="32" font-weight="750" text-anchor="start">From query to evidence-linked report</text>
+  <text x="40" y="86" fill="#465C76" font-size="17" font-weight="400" text-anchor="start">A shared handler coordinates retrieval, calculations, interpretation, and storage.</text>
+  <rect x="40" y="112" width="150" height="32" rx="16" fill="#EAF3FF" stroke="none"/>
+  <text x="115" y="133" fill="#172B4D" font-size="14" font-weight="700" text-anchor="middle">Competitor Spy</text>
+  <rect x="202" y="112" width="150" height="32" rx="16" fill="#EAF3FF" stroke="none"/>
+  <text x="277" y="133" fill="#172B4D" font-size="14" font-weight="700" text-anchor="middle">Trend Detector</text>
+  <path d="M368 128H406m-6-5 6 5-6 5" fill="none" stroke="#465C76" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="423" y="107" width="657" height="42" rx="14" fill="#F6F9FC" stroke="#D8E3EF"/>
+  <text x="442" y="134" fill="#172B4D" font-size="16" font-weight="750" text-anchor="start">Shared API</text>
+  <text x="555" y="134" fill="#465C76" font-size="16" font-weight="400" text-anchor="start">Node.js or Supabase Edge</text>
+  <rect x="961" y="112" width="105" height="32" rx="16" fill="#E3F7F2" stroke="none"/>
+  <text x="1013.5" y="133" fill="#172B4D" font-size="14" font-weight="700" text-anchor="middle">Live path</text>
+  <path d="M748 150v13H158v13m-5-5 5 5 5-5" fill="none" stroke="#465C76" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="40" y="180" width="236" height="163" rx="16" fill="#EAF3FF" stroke="none"/>
+  <rect x="56" y="195" width="40" height="40" rx="10" fill="#FFFFFF" stroke="none"/>
+  <path d="M13 21a7 7 0 1 1 14 0 7 7 0 0 1-14 0Zm12 5 5 5" transform="translate(55 194)" fill="none" stroke="#257DE0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="56" y="263" fill="#172B4D" font-size="20" font-weight="750" text-anchor="start">Retrieve a sample</text>
+  <text x="56" y="288" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">Search captions and</text>
+  <text x="56" y="308" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">transcripts with Oriane.</text>
+  <path d="M280 261H304m-6-5 6 5-6 5" fill="none" stroke="#465C76" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="308" y="180" width="236" height="163" rx="16" fill="#E3F7F2" stroke="none"/>
+  <rect x="324" y="195" width="40" height="40" rx="10" fill="#FFFFFF" stroke="none"/>
+  <path d="M12 30h18M15 27v-5m6 5V17m6 10V12" transform="translate(323 194)" fill="none" stroke="#00A88F" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="324" y="263" fill="#172B4D" font-size="20" font-weight="750" text-anchor="start">Measure in code</text>
+  <text x="324" y="288" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">Normalize clips, merge</text>
+  <text x="324" y="308" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">duplicates, and calculate</text>
+  <text x="324" y="328" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">KPIs and weekly counts.</text>
+  <path d="M548 261H572m-6-5 6 5-6 5" fill="none" stroke="#465C76" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="576" y="180" width="236" height="163" rx="16" fill="#F0EBFD" stroke="none"/>
+  <rect x="592" y="195" width="40" height="40" rx="10" fill="#FFFFFF" stroke="none"/>
+  <path d="M12 15h18v13H20l-5 4v-4h-3Zm5 7 3 3 6-7" transform="translate(591 194)" fill="none" stroke="#7661C8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="592" y="263" fill="#172B4D" font-size="20" font-weight="750" text-anchor="start">Check evidence</text>
+  <text x="592" y="288" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">OpenAI, Claude, or Lovable</text>
+  <text x="592" y="308" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">returns a structured analysis.</text>
+  <text x="592" y="328" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">Validate cited video IDs.</text>
+  <path d="M816 261H840m-6-5 6 5-6 5" fill="none" stroke="#465C76" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="844" y="180" width="236" height="163" rx="16" fill="#FFF1E8" stroke="none"/>
+  <rect x="860" y="195" width="40" height="40" rx="10" fill="#FFFFFF" stroke="none"/>
+  <path d="M15 11h10l4 4v16H15Zm10 0v5h4M19 21h6m-6 5h6" transform="translate(859 194)" fill="none" stroke="#F47230" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="860" y="263" fill="#172B4D" font-size="20" font-weight="750" text-anchor="start">Save and review</text>
+  <text x="860" y="288" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">Save the snapshot in</text>
+  <text x="860" y="308" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">Supabase. Reopen evidence,</text>
+  <text x="860" y="328" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">reports, and history.</text>
+  <rect x="40" y="369" width="1040" height="41" rx="12" fill="#F6F9FC" stroke="#D8E3EF"/>
+  <text x="56" y="395" fill="#172B4D" font-size="15" font-weight="750" text-anchor="start">Backend demo</text>
+  <text x="192" y="395" fill="#465C76" font-size="15" font-weight="450" text-anchor="start">Fictional search and interpretation adapters with in-memory history.</text>
+</svg>

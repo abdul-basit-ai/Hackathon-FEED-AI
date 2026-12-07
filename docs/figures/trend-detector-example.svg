@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="558" viewBox="0 0 1120 558" role="img" aria-labelledby="title description" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+  <title id="title">Trend Detector illustrated using fictional browser fixture data</title>
+  <desc id="description">The Protein coffee fixture shows 36 videos over 30 days and 2,080,000 views. The five theme counts are 14 recipe how-to, 8 taste tests, 6 gym routines, 5 product reviews, and 3 nutrition facts. The recipe tutorial insight links to @fitkitchen and @macrobarista.</desc>
+  <rect x="0" y="0" width="1120" height="558" rx="0" fill="#FFFFFF" stroke="none"/>
+  <rect x="1" y="1" width="1118" height="556" rx="20" fill="none" stroke="#D8E3EF"/>
+  <text x="38" y="56" fill="#172B4D" font-size="31" font-weight="750" text-anchor="start">Trend Detector</text>
+  <text x="38" y="86" fill="#465C76" font-size="20" font-weight="550" text-anchor="start">Protein coffee</text>
+  <rect x="819" y="35" width="263" height="32" rx="16" fill="#FFF1E8" stroke="none"/>
+  <text x="950.5" y="56" fill="#172B4D" font-size="14" font-weight="700" text-anchor="middle">ILLUSTRATION · FICTIONAL DATA</text>
+  <rect x="38" y="112" width="1044" height="72" rx="14" fill="#F6F9FC" stroke="#D8E3EF"/>
+  <text x="58" y="146" fill="#172B4D" font-size="23" font-weight="750" text-anchor="start">36</text>
+  <text x="58" y="168" fill="#465C76" font-size="15" font-weight="500" text-anchor="start">Sample videos</text>
+  <text x="407" y="146" fill="#172B4D" font-size="23" font-weight="750" text-anchor="start">30 days</text>
+  <text x="407" y="168" fill="#465C76" font-size="15" font-weight="500" text-anchor="start">Analysis window</text>
+  <text x="756" y="146" fill="#172B4D" font-size="23" font-weight="750" text-anchor="start">2.08M</text>
+  <text x="756" y="168" fill="#465C76" font-size="15" font-weight="500" text-anchor="start">Total views</text>
+  <rect x="38" y="206" width="506" height="307" rx="16" fill="#FFFFFF" stroke="#D8E3EF"/>
+  <text x="58" y="241" fill="#172B4D" font-size="21" font-weight="750" text-anchor="start">Theme frequency</text>
+  <text x="58" y="270" fill="#465C76" font-size="15" font-weight="450" text-anchor="start">Videos per recurring theme</text>
+  <path d="M225 293V475" fill="none" stroke="#D8E3EF" stroke-width="1"/>
+  <text x="225" y="492" fill="#465C76" font-size="14" font-weight="500" text-anchor="middle">0</text>
+  <path d="M289 293V475" fill="none" stroke="#D8E3EF" stroke-width="1"/>
+  <text x="289" y="492" fill="#465C76" font-size="14" font-weight="500" text-anchor="middle">4</text>
+  <path d="M353 293V475" fill="none" stroke="#D8E3EF" stroke-width="1"/>
+  <text x="353" y="492" fill="#465C76" font-size="14" font-weight="500" text-anchor="middle">8</text>
+  <path d="M417 293V475" fill="none" stroke="#D8E3EF" stroke-width="1"/>
+  <text x="417" y="492" fill="#465C76" font-size="14" font-weight="500" text-anchor="middle">12</text>
+  <path d="M481 293V475" fill="none" stroke="#D8E3EF" stroke-width="1"/>
+  <text x="481" y="492" fill="#465C76" font-size="14" font-weight="500" text-anchor="middle">16</text>
+  <text x="58" y="318" fill="#465C76" font-size="15" font-weight="500" text-anchor="start">Recipe how-to</text>
+  <rect x="225" y="304" width="224" height="18" rx="4" fill="#257DE0" stroke="none"/>
+  <text x="458" y="318" fill="#172B4D" font-size="15" font-weight="700" text-anchor="start">14</text>
+  <text x="58" y="354" fill="#465C76" font-size="15" font-weight="500" text-anchor="start">Taste test</text>
+  <rect x="225" y="340" width="128" height="18" rx="4" fill="#257DE0" stroke="none"/>
+  <text x="362" y="354" fill="#172B4D" font-size="15" font-weight="700" text-anchor="start">8</text>
+  <text x="58" y="390" fill="#465C76" font-size="15" font-weight="500" text-anchor="start">Gym routine</text>
+  <rect x="225" y="376" width="96" height="18" rx="4" fill="#257DE0" stroke="none"/>
+  <text x="330" y="390" fill="#172B4D" font-size="15" font-weight="700" text-anchor="start">6</text>
+  <text x="58" y="426" fill="#465C76" font-size="15" font-weight="500" text-anchor="start">Product review</text>
+  <rect x="225" y="412" width="80" height="18" rx="4" fill="#257DE0" stroke="none"/>
+  <text x="314" y="426" fill="#172B4D" font-size="15" font-weight="700" text-anchor="start">5</text>
+  <text x="58" y="462" fill="#465C76" font-size="15" font-weight="500" text-anchor="start">Nutrition facts</text>
+  <rect x="225" y="448" width="48" height="18" rx="4" fill="#257DE0" stroke="none"/>
+  <text x="282" y="462" fill="#172B4D" font-size="15" font-weight="700" text-anchor="start">3</text>
+  <rect x="564" y="206" width="518" height="307" rx="16" fill="#FFFFFF" stroke="#D8E3EF"/>
+  <rect x="586" y="224" width="91" height="32" rx="16" fill="#F0EBFD" stroke="none"/>
+  <text x="631.5" y="245" fill="#172B4D" font-size="14" font-weight="700" text-anchor="middle">AI insight</text>
+  <text x="586" y="288" fill="#172B4D" font-size="22" font-weight="750" text-anchor="start">Recipe tutorials dominate</text>
+  <text x="586" y="314" fill="#465C76" font-size="16" font-weight="450" text-anchor="start">2 supporting videos in this fixture</text>
+  <rect x="586" y="336" width="474" height="64" rx="11" fill="#F6F9FC" stroke="#D8E3EF"/>
+  <rect x="599" y="351" width="34" height="34" rx="8" fill="#E3F7F2" stroke="none"/>
+  <path d="M612 360l10 8-10 8Z" fill="#00A88F"/>
+  <text x="648" y="362" fill="#172B4D" font-size="15" font-weight="700" text-anchor="start">3-ingredient protein iced coffee</text>
+  <text x="648" y="383" fill="#465C76" font-size="14" font-weight="500" text-anchor="start">@fitkitchen · 412K views</text>
+  <rect x="586" y="412" width="474" height="64" rx="11" fill="#F6F9FC" stroke="#D8E3EF"/>
+  <rect x="599" y="427" width="34" height="34" rx="8" fill="#E3F7F2" stroke="none"/>
+  <path d="M612 436l10 8-10 8Z" fill="#00A88F"/>
+  <text x="648" y="438" fill="#172B4D" font-size="15" font-weight="700" text-anchor="start">My morning proffee ritual</text>
+  <text x="648" y="459" fill="#465C76" font-size="14" font-weight="500" text-anchor="start">@macrobarista · 228K views</text>
+  <text x="38" y="539" fill="#465C76" font-size="14" font-weight="500" text-anchor="start">Illustrated workspace based on the checked-in browser fixture.</text>
+</svg>
